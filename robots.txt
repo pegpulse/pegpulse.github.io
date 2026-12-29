@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pegpulse.github.io/sitemap.xml
